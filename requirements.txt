@@ -1,0 +1,6 @@
+numpy>=1.24,<3
+torch>=2.6,<3
+transformers>=4.57,<5
+Pillow>=10
+scikit-learn>=1.5,<2
+matplotlib>=3.8,<4
